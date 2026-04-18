@@ -1,0 +1,4 @@
+[submodule "autopilot"]
+	path = autopilot
+	url = https://github.com/dejspice/agentic-job
+	branch = cursor/restore-temporal-runtime-8f3b
